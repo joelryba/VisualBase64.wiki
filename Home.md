@@ -1,0 +1,3 @@
+Welcome to the Visual-Base64 wiki!
+
+This is a simple code project just to give programmers a visual tool for quick coding and decoding of Base64. In debugging some XML and HTML embedded documents, as well as with email, I've found that sometimes I want to cut and paste and Base64 string into something and in one click get the binary document just to verify its contents. This tool does that. The same function is easily done in other tools or command line but this tool is just quick by being visual and using cut and paste as a means of moving to and from Base64.
